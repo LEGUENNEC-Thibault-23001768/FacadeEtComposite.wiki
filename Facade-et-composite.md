@@ -13,13 +13,13 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 ### **Diagramme du Pattern Façade**
 
 ```mermaid
-Client-->Facade;
-    Facade-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème2;
-    ClasseDuSousSystème2-->ClasseDuSousSystème3;
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
 ```
+
 
 ### Avantages et inconvénients
 
