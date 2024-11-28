@@ -1,9 +1,8 @@
 ### Welcome to the FacadeEtComposite wiki!
 
 
-## Façade
+## Façade `#4287f5`
 Le pattern Façade offre une interface simplifiée vers un ensemble complexe de sous-systèmes. Il permet de réduire la complexité en masquant les détails d'implémentation
-
 
 Schéma pour illustrer le pattern Facade:
 
