@@ -1,7 +1,23 @@
-### Welcome to the FacadeEtComposite wiki!
+# **Wiki : Design Patterns Façade et Composite**
 
-## <span style="color: #26B260"> Façade </span>
-Le pattern Façade offre une interface simplifiée vers un ensemble complexe de sous-systèmes. Il permet de réduire la complexité en masquant les détails d'implémentation
+---
+
+## **Façade**
+
+### **Définition**
+
+Le **pattern Façade** fournit une interface simplifiée pour interagir avec un ensemble complexe de sous-systèmes. Il est souvent utilisé pour réduire la complexité d'un système en masquant les détails d'implémentation et en offrant une interface unifiée.
+
+---
+
+### **Diagramme du Pattern Façade**
+
+```mermaid
+graph TD;
+    Client-->Facade;
+    Facade-->SousSysteme1;
+    Facade-->SousSysteme2;
+    SousSysteme2-->SousSysteme3;
 
 ### Avantages et inconvénients
 
