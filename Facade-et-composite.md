@@ -14,7 +14,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
 ```mermaid
   graph TD;
-      A-->B;
+      Client-->Facade;
       A-->C;
       B-->D;
       C-->D;
