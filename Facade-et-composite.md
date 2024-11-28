@@ -12,7 +12,8 @@ graph TD;
     Client-->Facade;
     Facade-->ClasseDuSousSystème;
     ClasseDuSousSystème-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème2;
+    ClasseDuSousSystème2-->ClasseDuSousSystème3;
 ```
 
 
