@@ -11,7 +11,7 @@ Schéma pour illustrer le pattern Facade:
 graph TD;
     Client-->Facade;
     Facade-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème1;
     ClasseDuSousSystème-->ClasseDuSousSystème2;
     ClasseDuSousSystème2-->ClasseDuSousSystème3;
 ```
