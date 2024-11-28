@@ -6,9 +6,9 @@ Le pattern Façade offre une interface simplifiée vers un ensemble complexe de 
 
 ### Avantages et inconvénients
 
-Vous pouvez isoler votre code de la complexité du sous-système
+:heavy_check_mark: Vous pouvez isoler votre code de la complexité du sous-système
  
-Une façade peut devenir un "_God Object_"(https://fr.wikipedia.org/wiki/God_object) associée à toutes les classes de l'application.
+:-1: Une façade peut devenir un "_God Object_"(https://fr.wikipedia.org/wiki/God_object) associée à toutes les classes de l'application.
 
 Schéma pour illustrer le pattern Facade:
 
