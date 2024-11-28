@@ -13,11 +13,13 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 ### **Diagramme du Pattern Façade**
 
 ```mermaid
-graph TD;
-    Client-->Facade;
-    Facade-->SousSysteme1;
-    Facade-->SousSysteme2;
-    SousSysteme2-->SousSysteme3;
+Client-->Facade;
+    Facade-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème2;
+    ClasseDuSousSystème2-->ClasseDuSousSystème3;
+```
 
 ### Avantages et inconvénients
 
@@ -26,15 +28,6 @@ graph TD;
 :-1: Une façade peut devenir un "_God Object_"(https://fr.wikipedia.org/wiki/God_object) associée à toutes les classes de l'application.
 
 Schéma pour illustrer le pattern Facade:
-
-```mermaid
-graph TD;
-    Client-->Facade;
-    Facade-->ClasseDuSousSystème;
-    ClasseDuSousSystème-->ClasseDuSousSystème1;
-    ClasseDuSousSystème-->ClasseDuSousSystème2;
-    ClasseDuSousSystème2-->ClasseDuSousSystème3;
-```
 
 
 ## Composite
