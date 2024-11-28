@@ -1,7 +1,7 @@
 ### Welcome to the FacadeEtComposite wiki!
 
 
-## Façade `#4287f5`
+## [color=#26B260] Façade [/color]
 Le pattern Façade offre une interface simplifiée vers un ensemble complexe de sous-systèmes. Il permet de réduire la complexité en masquant les détails d'implémentation
 
 ### Avantages et inconvénients
