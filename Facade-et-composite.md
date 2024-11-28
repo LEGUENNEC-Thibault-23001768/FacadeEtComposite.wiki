@@ -1,6 +1,6 @@
 ### Welcome to the FacadeEtComposite wiki!
 
-<code style="color : aqua">text</code>
+<code style="color : red">text</code>
 ## <span style="color: #26B260"> Façade </span>
 Le pattern Façade offre une interface simplifiée vers un ensemble complexe de sous-systèmes. Il permet de réduire la complexité en masquant les détails d'implémentation
 
