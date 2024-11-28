@@ -1,19 +1,19 @@
 ### Welcome to the FacadeEtComposite wiki!
 
-Here is a simple flow chart:
-
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-```
-
-
 
 ## Façade
 Le pattern Façade offre une interface simplifiée vers un ensemble complexe de sous-systèmes. Il permet de réduire la complexité en masquant les détails d'implémentation
+
+
+Schéma pour illustrer le pattern Facade:
+
+```mermaid
+graph TD;
+    Client-->Facade;
+    Facade-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème;
+    ClasseDuSousSystème-->ClasseDuSousSystème;
+```
 
 
 ## Composite
