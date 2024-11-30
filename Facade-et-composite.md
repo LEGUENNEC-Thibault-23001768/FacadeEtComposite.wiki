@@ -14,7 +14,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
 ```mermaid
   graph TD;
-      %% Déclaration des éléments principaux
+
     Client-->Facade;
     Facade-->Classe1DuSousSystème;
     Facade-->Classe2DuSousSystème;
@@ -22,21 +22,23 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
     %% Encadrement du sous-système
-    subgraph SousSystème 
+    subgraph SousSystème ["Sous-système (encadré)"]
         style SousSystème stroke-dasharray: 5,5
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
+        InvisiblePoint[" "] 
     end
 
-    %% Ajout des notes
+    %% Notes explicatives
     note1["Note : Client heureux dont le travail vient d'être facilité par la façade"];
     note2["Note : Sous-système plus complexe"];
     note3["Note : Fournit une interface simplifiée"];
 
+    %% Liens des notes
     note1-.->Client;
     note3-.->Facade;
-    note2-.->SousSystème;
+    note2-.->InvisiblePoint; 
 ```
 
 
