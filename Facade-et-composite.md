@@ -13,12 +13,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 ### **Diagramme du Pattern Façade**
 
 ```mermaid
-%% ### **Diagramme du Pattern Façade**
-%% Ce diagramme illustre le pattern de conception Façade,
-%% où un client interagit avec une façade simplifiée
-%% qui orchestre les interactions avec les sous-systèmes.
   graph TD;
-      %% Le client utilise la façade
       Client-->Facade;
       Facade-->ClasseDuSousSystème1;
       Facade-->ClasseDuSousSystème2;
