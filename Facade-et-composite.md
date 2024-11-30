@@ -18,6 +18,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
       Facade-->ClasseDuSousSystème1;
       Facade-->ClasseDuSousSystème2;
       ClasseDuSousSystème1-->ClasseDuSousSystème2;
+      ClasseDuSousSystème2-->ClasseDuSousSystème3;
 ```
 
 
