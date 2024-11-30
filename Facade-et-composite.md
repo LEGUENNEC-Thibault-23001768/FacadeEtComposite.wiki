@@ -25,7 +25,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
       note1-.->Client ;
       note2-.->Classe3DuSousSystème;
-      note3-.->Facade
+      note3-.->Facade;
 
 ```
 
