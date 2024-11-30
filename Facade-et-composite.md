@@ -79,3 +79,13 @@ Le pattern Composite permet de manipuler des objets individuels et des compositi
     classDef FeuilleStyle fill:#98FB98,stroke:#32CD32,stroke-width:2; 
 
 ```
+
+### Avantages et inconvénients
+
+:heavy_check_mark: Avantages
+
+Permet de traiter de manière uniforme les objets individuels et les compositions d'objets. Cela simplifie    l'interface pour les clients qui interagissent avec les objets du système.
+
+:-1: Inconvénients
+
+Peut entraîner une surcharge si la hiérarchie d'objets devient trop complexe, ce qui peut rendre le système difficile à comprendre.
