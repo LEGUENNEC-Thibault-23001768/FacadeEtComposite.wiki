@@ -22,7 +22,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
     %% Encadrement du sous-système
-    subgraph SousSystème ["Sous-système"]
+    subgraph SousSystème 
         style SousSystème stroke-dasharray: 5,5
         Classe1DuSousSystème;
         Classe2DuSousSystème;
@@ -31,15 +31,12 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
     %% Ajout des notes
     note1["Note : Client heureux dont le travail vient d'être facilité par la façade"];
-    note2["Note : Le sous-système est plus complexe mais masqué par la façade"];
+    note2["Note : Sous-système plus complexe"];
     note3["Note : Fournit une interface simplifiée"];
-    note4["Note : Ce cadre représente les classes du sous-système"];
 
-    %% Positionnement des notes
     note1-.->Client;
-    note2-.->Classe3DuSousSystème;
     note3-.->Facade;
-    note4-.->SousSystème;
+    note2-.->SousSystème;
 ```
 
 
