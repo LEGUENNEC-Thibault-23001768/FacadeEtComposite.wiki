@@ -44,8 +44,30 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
  
 :-1: Une façade peut devenir un "_God Object_"(https://fr.wikipedia.org/wiki/God_object) associée à toutes les classes de l'application.
 
-Schéma pour illustrer le pattern Facade:
 
 
 ## Composite
 Le pattern Composite permet de manipuler des objets individuels et des compositions d'objets de manière uniforme. Idéal pour représenter des hiérarchies d'éléments
+
+```mermaid
+   graph TD;
+
+    %% Couleurs pour chaque type d'élément
+    style Component fill:#f9f9f9,stroke:#333,stroke-width:2
+    style Leaf fill:#c8e6c9,stroke:#4caf50,stroke-width:2
+    style Composite fill:#ffccbc,stroke:#ff5722,stroke-width:2
+
+    %% Déclaration des éléments
+    Component["<<Component>>\n- Operation()"]:::Component
+    Composite1["<<Composite>>\n- Add(Component)\n- Remove(Component)\n- GetChild()"]:::Composite
+    Composite2["<<Composite>>"]:::Composite
+    Leaf1["<<Leaf>>\n- Operation()"]:::Leaf
+    Leaf2["<<Leaf>>"]:::Leaf
+
+    %% Relations
+    Component --> Composite1
+    Composite1 --> Leaf1
+    Composite1 --> Leaf2
+    Composite1 --> Composite2
+    Composite2 --> Leaf2 
+```
