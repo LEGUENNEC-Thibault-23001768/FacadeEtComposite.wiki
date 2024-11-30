@@ -14,7 +14,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
 ```mermaid
   graph TD;
-      Client-->Facade;
+      Client["Client : Interagit avec la Façade"]--> Facade["Facade : Fournit une interface simplifiée"];
       Facade-->ClasseDuSousSystème1;
       Facade-->ClasseDuSousSystème2;
       ClasseDuSousSystème1-->ClasseDuSousSystème2;
