@@ -17,9 +17,9 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
     style Client fill:#80DEEA,stroke:#00796B,stroke-width:2
     style Facade fill:#FFEB3B,stroke:#F57F17,stroke-width:2
-    style Classe1DuSousSystème fill:#C5E1A5,stroke:#388E3C,stroke-width:2
-    style Classe2DuSousSystème fill:#FFCDD2,stroke:#D32F2F,stroke-width:2
-    style Classe3DuSousSystème fill:#D1C4E9,stroke:#512DA8,stroke-width:2
+    style Classe1DuSousSystème fill:#C8E6C9,stroke:#388E3C,stroke-width:2
+    style Classe2DuSousSystème fill:#A5D6A7,stroke:#388E3C,stroke-width:2
+    style Classe3DuSousSystème fill:#81C784,stroke:#388E3C,stroke-width:2
 
     Client-->Facade;
     Facade-->Classe1DuSousSystème;
@@ -27,21 +27,22 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     Classe1DuSousSystème-->Classe2DuSousSystème;
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
-    subgraph SousSystème
-        style SousSystème stroke-dasharray: 5,5,stroke:#00796B,stroke-width:2
+    subgraph '
+        style ' stroke-dasharray: 5,5,stroke:#388E3C,stroke-width:2
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
     end
 
+    %% Notes explicatives
     note1["Client heureux dont le travail vient d'être facilité par la façade"];
     note2["Sous-système plus complexe"];
     note3["Fournit une interface simplifiée"];
 
+
     note1-.->Client;
     note3-.->Facade;
     note2-.->Classe2DuSousSystème;
-
 
 ```
 
