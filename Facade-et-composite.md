@@ -28,9 +28,9 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
         Classe3DuSousSystème;
     end
 
-    note1["Note : Client heureux dont le travail vient d'être facilité par la façade"];
-    note2["Note : Sous-système plus complexe"];
-    note3["Note : Fournit une interface simplifiée"];
+    note1["Client heureux dont le travail vient d'être facilité par la façade"];
+    note2["Sous-système plus complexe"];
+    note3["Fournit une interface simplifiée"];
 
     note1-.->Client;
     note3-.->Facade;
