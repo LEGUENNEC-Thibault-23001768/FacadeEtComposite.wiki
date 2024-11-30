@@ -27,7 +27,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
-        InvisiblePoint[" "] %% Point invisible pour cibler le cadre
+        InvisiblePoint[" "]
     end
 
     %% Notes explicatives
