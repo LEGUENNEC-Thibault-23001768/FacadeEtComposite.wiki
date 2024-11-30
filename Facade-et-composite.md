@@ -27,8 +27,8 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     Classe1DuSousSystème-->Classe2DuSousSystème;
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
-    subgraph SousSystème
-        style SousSystème stroke-dasharray: 5,5,stroke:#FF5722,stroke-width:2
+    subgraph '
+        style ' stroke-dasharray: 5,5,stroke:#FF5722,stroke-width:2
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
