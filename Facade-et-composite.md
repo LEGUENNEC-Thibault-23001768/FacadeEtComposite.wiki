@@ -52,22 +52,21 @@ Le pattern Composite permet de manipuler des objets individuels et des compositi
 ```mermaid
    graph TD;
 
-    %% Couleurs pour chaque type d'élément
-    style Component fill:#f9f9f9,stroke:#333,stroke-width:2
-    style Leaf fill:#c8e6c9,stroke:#4caf50,stroke-width:2
-    style Composite fill:#ffccbc,stroke:#ff5722,stroke-width:2
+    Objet["Objet"]:::ObjetStyle
+    Composite1["Composite(Groupe d'objets)"]:::CompositeStyle
+    Composite2["Composite(Sous-groupe)"]:::CompositeStyle
+    Feuille1["Feuille"]:::FeuilleStyle
+    Feuille2["Feuille"]:::FeuilleStyle
+    Feuille3["Feuille"]:::FeuilleStyle
 
-    %% Déclaration des éléments
-    Component["<<Component>>\n- Operation()"]:::Component
-    Composite1["<<Composite>>\n- Add(Component)\n- Remove(Component)\n- GetChild()"]:::Composite
-    Composite2["<<Composite>>"]:::Composite
-    Leaf1["<<Leaf>>\n- Operation()"]:::Leaf
-    Leaf2["<<Leaf>>"]:::Leaf
-
-    %% Relations
-    Component --> Composite1
-    Composite1 --> Leaf1
-    Composite1 --> Leaf2
+    Objet --> Composite1
+    Composite1 --> Feuille1
+    Composite1 --> Feuille2
     Composite1 --> Composite2
-    Composite2 --> Leaf2 
+    Composite2 --> Feuille3
+
+    classDef ObjetStyle fill:#87CEEB,stroke:#1E90FF,stroke-width:2; 
+    classDef CompositeStyle fill:#FFD700,stroke:#FFA500,stroke-width:2; 
+    classDef FeuilleStyle fill:#98FB98,stroke:#32CD32,stroke-width:2; 
+
 ```
