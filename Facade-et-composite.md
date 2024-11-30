@@ -21,12 +21,11 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     Classe1DuSousSystème-->Classe2DuSousSystème;
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
-    subgraph SousSystème
-        style SousSystème stroke-dasharray: 5,5
+    subgraph '
+        style ' stroke-dasharray: 5,5
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
-        InvisiblePoint[" "]
     end
 
     note1["Note : Client heureux dont le travail vient d'être facilité par la façade"];
@@ -35,7 +34,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
     note1-.->Client;
     note3-.->Facade;
-    note2-.->InvisiblePoint;
+    note2-.->Classe2DuSousSystème;
 ```
 
 
