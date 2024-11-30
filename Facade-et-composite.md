@@ -56,7 +56,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 
 
 ## Composite
-Le pattern Composite permet de manipuler des objets individuels et des compositions d'objets de manière uniforme. Idéal pour représenter des hiérarchies d'éléments.
+Le **pattern Composite** permet de manipuler des objets individuels et des compositions d'objets de manière uniforme. Idéal pour représenter des hiérarchies d'éléments.
 
 ```mermaid
    graph TD;
