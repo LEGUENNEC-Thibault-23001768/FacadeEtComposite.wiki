@@ -15,14 +15,20 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
 ```mermaid
   graph TD;
 
+    style Client fill:#B3E5FC,stroke:#0288D1,stroke-width:2
+    style Facade fill:#FFEB3B,stroke:#FBC02D,stroke-width:2
+    style Classe1DuSousSystème fill:#C8E6C9,stroke:#388E3C,stroke-width:2
+    style Classe2DuSousSystème fill:#FFCCBC,stroke:#FF5722,stroke-width:2
+    style Classe3DuSousSystème fill:#D1C4E9,stroke:#7E57C2,stroke-width:2
+
     Client-->Facade;
     Facade-->Classe1DuSousSystème;
     Facade-->Classe2DuSousSystème;
     Classe1DuSousSystème-->Classe2DuSousSystème;
     Classe2DuSousSystème-->Classe3DuSousSystème;
 
-    subgraph '
-        style ' stroke-dasharray: 5,5
+    subgraph SousSystème
+        style SousSystème stroke-dasharray: 5,5,stroke:#FF5722,stroke-width:2
         Classe1DuSousSystème;
         Classe2DuSousSystème;
         Classe3DuSousSystème;
@@ -35,6 +41,7 @@ Le **pattern Façade** fournit une interface simplifiée pour interagir avec un 
     note1-.->Client;
     note3-.->Facade;
     note2-.->Classe2DuSousSystème;
+
 ```
 
 
