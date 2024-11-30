@@ -89,3 +89,17 @@ Permet de traiter de manière uniforme les objets individuels et les composition
 :-1: Inconvénients
 
 Peut entraîner une surcharge si la hiérarchie d'objets devient trop complexe, ce qui peut rendre le système difficile à comprendre.
+
+<br>
+
+### **Comparaison des deux Pattern**
+
+<br>
+
+| Critère               | **Façade**                               | **Composite**                           |
+|-----------------------|------------------------------------------|-----------------------------------------|
+| **Objectif principal** | Simplification de l’interface utilisateur | Manipulation uniforme des objets simples et composites |
+| **Utilisation typique**| Interfaces simplifiées pour des sous-systèmes complexes | Structures hiérarchiques d’objets |
+| **Avantages**          | Masquage de la complexité                | Traitement uniforme des objets simples et composites |
+| **Inconvénients**      | Peut devenir un "God Object"            | Surcharge de complexité pour des hiérarchies trop profondes |
+
